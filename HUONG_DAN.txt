@@ -1,0 +1,28 @@
+CÀI PHẦN MỀM QLVB THÀNH ỨNG DỤNG TRÊN IPHONE (CHẠY KHÔNG CẦN MẠNG)
+
+Thư mục này gồm: index.html (phần mềm), manifest.json, sw.js, 3 ảnh biểu tượng.
+Không chứa dữ liệu văn bản nào. Dữ liệu chỉ nằm trong iPhone.
+
+1) Đưa thư mục lên một trang web miễn phí (chỉ làm 1 lần), ví dụ GitHub Pages:
+   - Tạo tài khoản github.com, tạo kho (repository) mới, đặt chế độ Public.
+   - Bấm "Add file > Upload files", kéo cả 6 tệp trong thư mục này vào, bấm Commit.
+   - Vào Settings > Pages > Source: chọn "Deploy from a branch", nhánh main, thư mục / (root), bấm Save.
+   - Đợi 1-2 phút, trang có địa chỉ dạng: https://ten-tai-khoan.github.io/ten-kho/
+
+2) Trên iPhone (cần mạng lần này):
+   - Mở địa chỉ trên bằng Safari.
+   - Bấm nút Chia sẻ > "Thêm vào MH chính" (Add to Home Screen) > Thêm.
+   - Mở phần mềm từ biểu tượng QLVB vừa tạo, đợi vài giây để máy lưu sẵn.
+
+3) Chuyển dữ liệu từ bản cũ sang:
+   - Mở bản cũ (file QuanLyVanBan.html) > Cài đặt > Tạo file sao lưu > Lưu vào Tệp.
+   - Mở ứng dụng QLVB mới > Cài đặt > Khôi phục > chọn file vừa lưu.
+   - Kiểm tra đủ văn bản rồi mới thôi dùng bản cũ.
+
+4) Từ nay mở bằng biểu tượng QLVB, có mạng hay không đều chạy.
+   - Cập nhật phiên bản: tải index.html mới đè lên trang web; lần mở tiếp theo có mạng,
+     phần mềm tự tải bản mới, tắt hẳn rồi mở lại là dùng bản mới. Dữ liệu giữ nguyên.
+
+LƯU Ý
+- Không xóa biểu tượng QLVB trên màn hình chính: xóa biểu tượng là xóa luôn dữ liệu bên trong.
+- Vẫn sao lưu định kỳ ra Tệp/laptop như trước.
